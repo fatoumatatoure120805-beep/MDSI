@@ -1,0 +1,28 @@
+# Fonction 1 : Calculer la moyenne de deux entiers
+def calculer_moyenne(a, b):
+    return (a + b) / 2
+
+
+# Fonction 2 : Calculer la permutation de deux entiers
+def permutation(n):
+    resultat = 1
+    for i in range(1, n + 1):
+        resultat *= i
+    return resultat
+
+
+# Fonction 3 : Vérifier si un entier est pair
+def entier(n):
+    if n % 2 == 0:
+        return "Le nombre est pair"
+    else:
+        return "Le nombre est impair"
+
+
+# Programme principal
+a = int(input("Entrez le premier entier : "))
+b = int(input("Entrez le deuxième entier : "))
+
+print("La moyenne est :", calculer_moyenne(a, b))
+print("La permutation de", a, "est :", permutation(a))
+print(entier(b))
